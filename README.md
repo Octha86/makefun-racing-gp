@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Octha86/makefun-racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Octha86/makefun-racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Octha86/makefun-racing-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Octha86/makefun-racing-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 # Turbo Coast GP
 
